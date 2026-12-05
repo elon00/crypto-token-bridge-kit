@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms crypto_token_bridge_kit_reentrancy_blocked
+#print axioms crypto_token_bridge_kit_underpaid_rejected
+#print axioms crypto_token_bridge_kit_zero_owner_rejected
+#print axioms crypto_token_bridge_kit_mint_preserves_cap
+#print axioms crypto_token_bridge_kit_mint_conserves_supply_diff
+end LeanVerify
