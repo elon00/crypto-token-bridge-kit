@@ -1,5 +1,3 @@
-import sys
-import time
 
 def test_reality_check():
     print("[1/5] Testing QuickNode Multi-Chain Global Relayer...")

@@ -13,7 +13,7 @@ export class QMoosaClient {
   private rpcUrl: string;
 
   constructor(config: QMoosaClientConfig) {
-    this.rpcUrl = config.quickNodeRpcurl;
+    this.rpcUrl = config.quickNodeQpcUrl;
   }
 
   public createX402Header(channelId: string, amount: string, nonce: number): string {
